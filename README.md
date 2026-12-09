@@ -70,13 +70,14 @@ AI & DS Student • Python Learner • Web Developer • DSA Explorer
 ---
 
 # 💻 Coding Profiles
+<p align="center">
 
 | Platform      | Profile                                                     |
 | ------------- | ----------------------------------------------------------- |
 | 🏆 CodeChef   | [manoj_07_30](https://www.codechef.com/users/manoj_07_30)   |
 | 🧠 LeetCode   | [amanojkumar3007](https://leetcode.com/amanojkumar3007/)    |
 | 💻 HackerRank | [amanojkumar991](https://www.hackerrank.com/amanojkumar991) |
-
+</p>
 ---
 
 # 📊 GitHub Analytics
